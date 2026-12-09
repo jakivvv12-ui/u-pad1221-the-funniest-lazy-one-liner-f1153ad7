@@ -1,0 +1,14 @@
+import os
+
+# One line about being lazy: the alarms form a committee and vote to snooze.
+# 66 characters, single sentence, twist lands on the last word.
+LINE = "I set five alarms this morning. All five of us agreed to snooze."
+
+def main():
+    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "out")
+    os.makedirs(out_dir, exist_ok=True)
+    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
+        f.write(LINE + "\n")
+
+if __name__ == "__main__":
+    main()
